@@ -1,0 +1,20 @@
+{
+  "mode": "DRY_RUN_ONLY",
+  "purpose": "draft",
+  "endpoint": "https://api.venice.ai/api/v1/chat/completions",
+  "payload": {
+    "model": "z-ai-glm-5-3-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You create entirely original, memorable, singable lyrics and coherent album narratives. Never imitate protected songs, lyrics, melodies, or identifiable artists. Use requested target language and script, respect album canon and age, avoid vague clichés, and write short breathable lines. Return valid JSON only, without Markdown or introductory comments. Keep lyrics_native strictly to singable lines plus [Verse], [Chorus], [Bridge] and [Outro] tags. Keep style_prompt, translation, romanization and pronunciation notes OUTSIDE lyrics_native. Mark uncertainty honestly."
+      },
+      {
+        "role": "user",
+        "content": "Write ONE original song based on the selected track. The chorus should be identifiable and memorable and the song should advance the album story. Choose a distinctive hook; avoid repeating approved hooks from other tracks. Use short, singable native-language lines and intentional standard section tags. Return JSON with track_id,title,language,locale,script,story_summary,hook, lyrics_native,style_prompt,review_only (object containing back_translation_en, romanization,pronunciation_flags,prosody_flags,needs_native_review), editorial_risks. Do not add review_only to lyrics_native. Do not copy any existing lyrics.\nALBUM BIBLE:\n{\n  \"album_id\": \"forest-lanterns-001\",\n  \"album_title\": \"Lanterns Through the Forest\",\n  \"theme\": \"Courage grows when we explore and help each other\",\n  \"audience\": \"Children ages 5-9\",\n  \"promise\": \"Six adventures, each with a small brave step\",\n  \"arc\": [\n    \"invitation\",\n    \"curiosity\",\n    \"doubt\",\n    \"kindness\",\n    \"discovery\",\n    \"homecoming\"\n  ],\n  \"world_canon\": {\n    \"characters\": [\n      \"Lantern Fox\",\n      \"Mina the mapmaker\"\n    ],\n    \"location\": \"an imaginary friendly forest\"\n  },\n  \"recurring_motifs\": [\n    \"lantern glow\",\n    \"maps\",\n    \"small steps\"\n  ],\n  \"sonic_identity\": {\n    \"style\": \"gentle acoustic folk-pop with celesta and hand percussion\",\n    \"vocal_profile\": \"warm adult lead\"\n  },\n  \"language_policy\": \"English, Spanish (es-MX), Hindi (hi-IN); each track sung only in its selected language\",\n  \"approved_hooks\": []\n}\nTRACK BRIEF:\n{\n  \"id\": \"02\",\n  \"title\": \"Pequeñas Huellas\",\n  \"narrative_role\": \"curiosity\",\n  \"energy\": 4,\n  \"language\": \"es\",\n  \"dialect\": \"es-MX\",\n  \"script\": \"Latin\",\n  \"duration_seconds\": 75,\n  \"hook_seed\": \"little tracks make a trail\",\n  \"unique_images\": [\n    \"dewdrops\",\n    \"winding stones\",\n    \"owl feathers\"\n  ]\n}\nALREADY APPROVED HOOKS:\n[]"
+      }
+    ]
+  },
+  "paid_request_sent": false,
+  "audio_generated": false
+}

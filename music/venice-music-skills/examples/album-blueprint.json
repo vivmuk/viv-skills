@@ -1,0 +1,18 @@
+{
+  "album_id": "forest-lanterns-001",
+  "album_title": "Lanterns Through the Forest",
+  "theme": "Courage grows when we explore and help each other",
+  "audience": "Children ages 5-9",
+  "promise": "Six adventures, each with a small brave step",
+  "arc": ["invitation", "curiosity", "doubt", "kindness", "discovery", "homecoming"],
+  "world_canon": {"characters": ["Lantern Fox", "Mina the mapmaker"], "location": "an imaginary friendly forest"},
+  "recurring_motifs": ["lantern glow", "maps", "small steps"],
+  "sonic_identity": {"style": "gentle acoustic folk-pop with celesta and hand percussion", "vocal_profile": "warm adult lead"},
+  "language_policy": "English, Spanish (es-MX), Hindi (hi-IN); each track sung only in its selected language",
+  "approved_hooks": [],
+  "tracks": [
+    {"id": "01", "title": "The Lantern Door", "narrative_role": "invitation", "energy": 3, "language": "en", "dialect": "en-US", "script": "Latin", "duration_seconds": 75, "hook_seed": "the first step opens the path", "unique_images": ["glowing lock", "paper map", "footprints"]},
+    {"id": "02", "title": "Pequeñas Huellas", "narrative_role": "curiosity", "energy": 4, "language": "es", "dialect": "es-MX", "script": "Latin", "duration_seconds": 75, "hook_seed": "little tracks make a trail", "unique_images": ["dewdrops", "winding stones", "owl feathers"]},
+    {"id": "03", "title": "A Quiet Corner", "narrative_role": "doubt", "energy": 2, "language": "en", "dialect": "en-US", "script": "Latin", "duration_seconds": 75, "hook_seed": "a small light is enough", "unique_images": ["sleeping mushroom", "hollow tree", "moonbeam"]}
+  ]
+}

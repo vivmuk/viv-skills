@@ -1,0 +1,48 @@
+[
+  {
+    "project": "KinderQuill storybook",
+    "audience": "children ages 4-8",
+    "song_type": "instrumental",
+    "duration_seconds": 60,
+    "language": "none",
+    "genre": "storybook chamber pop",
+    "mood_arc": "curious to triumphant",
+    "instruments": [
+      "marimba",
+      "pizzicato strings",
+      "gentle shakers"
+    ],
+    "bpm": 112,
+    "key": "G major",
+    "must_avoid": [
+      "vocals",
+      "abrupt loud drums"
+    ],
+    "style_prompt": "Original whimsical storybook chamber-pop instrumental for ages 4 to 8. 112 BPM in G major, marimba lead, pizzicato strings, warm bass and soft shakers; curious intro, gentle growing adventure, clear resolved triumphant ending; no vocals or spoken words."
+  },
+  {
+    "project": "Multilingual Spanish story song",
+    "audience": "children ages 4-8",
+    "song_type": "vocal",
+    "duration_seconds": 60,
+    "language": "es",
+    "genre": "acoustic pop",
+    "mood_arc": "hopeful to celebratory",
+    "bpm": 108,
+    "key": "G major",
+    "style_prompt": "Original Spanish-language cheerful acoustic pop song, 108 BPM in G major; clean warm adult female alto, nylon guitar, playful marimba, soft handclaps; natural Latin American Spanish diction and gentle repeated chorus; no English filler.",
+    "lyrics": "[Verse 1]\nSale el sol sobre el jardín\nUn camino espera por fin\n[Chorus]\nVamos juntos a explorar\nMil historias por contar"
+  },
+  {
+    "project": "Experimental Gujarati song",
+    "audience": "children ages 4-8",
+    "song_type": "vocal",
+    "language": "gu",
+    "genre": "gentle Gujarati folk-pop",
+    "bpm": 96,
+    "key": "D major",
+    "experimental_language": true,
+    "style_prompt": "Experimental original Gujarati-language gentle folk-pop, 96 BPM, harmonium, acoustic guitar and soft dholak, natural Gujarati pronunciation if supported, short repetitive refrain and clean vocal; preserve exact Gujarati words.",
+    "lyrics": "[Verse 1]\nનવો સૂરજ ઊગ્યો આજે\nહસતું આકાશ ગાયે આજે\n[Chorus]\nચાલો ચાલો સાથે જઈએ\nસપનાના રંગો લઈએ"
+  }
+]
